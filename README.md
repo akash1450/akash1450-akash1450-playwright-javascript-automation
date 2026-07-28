@@ -17,4 +17,5 @@
 | ✅ Task-11 | Completed | [View](docs/task-011/README.md) |
 | ✅ Task-12 | Completed | [View](docs/task-012/README.md) |
 | ✅ Task-13 | Completed | [View](docs/task-013/README.md) |
-| ⏳ Task-14 | In Progress | Coming Soon |
+| ✅ Task-14 | Completed | [View](docs/task-014/README.md) |
+| ⏳ Task-15 | In Progress | Coming Soon |
